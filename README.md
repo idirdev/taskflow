@@ -106,3 +106,27 @@ taskflow/
 ## License
 
 This project is licensed under the MIT License. See the [LICENSE](LICENSE) file for details.
+
+---
+
+## 🇫🇷 Français
+
+Application de gestion de projet style Kanban avec support glisser-déposer — construite avec Next.js, TypeScript et Tailwind CSS.
+
+### Fonctionnalités
+
+- **Glisser-Déposer** — Déplacez les tâches entre les colonnes avec @dnd-kit
+- **Trois colonnes par défaut** — À faire, En cours et Terminé
+- **Système de priorités** — Niveaux Faible, Moyen, Élevé et Critique avec badges colorés
+- **Gestion des tâches** — Créez, modifiez et supprimez des tâches via une interface modale
+- **Recherche et filtrage** — Recherche en temps réel sur les titres, descriptions, assignés et tags
+- **Avatars des assignés** — Initiales auto-générées avec mappage de couleurs cohérent
+- **Suivi des dates d'échéance** — Affichage de dates relatives avec avertissements de retard
+- **Thème sombre** — Interface sombre soignée conçue pour les longues sessions de travail
+
+### Démarrage rapide
+
+```bash
+npm install
+npm run dev
+```
